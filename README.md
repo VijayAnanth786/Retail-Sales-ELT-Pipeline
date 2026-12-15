@@ -163,5 +163,6 @@ The dashboard shows:
 
 ## Author
 
-**Your Name**
-[LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/)
+Vijay Ananth R S
+[LinkedIn](https://www.linkedin.com/in/vijay-ananth-r-s-3a4979379/) 
+[GitHub](https://github.com/VijayAnanth786)
