@@ -40,7 +40,6 @@ A Databricks **Job** runs the three SQL steps in order:
 
 All three tasks run successfully in order (total run time about 35 seconds on the Serverless Starter Warehouse).
 
-![Databricks job run](images/job_run.png)
 
 ## Tech Stack
 
@@ -103,7 +102,6 @@ The dashboard shows:
 - Top sub-categories by profit (table)
 - Filters for region, category and date
 
-![Retail Sales Dashboard](images/dashboard.png)
 
 ### Key results
 
